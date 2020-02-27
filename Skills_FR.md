@@ -72,3 +72,11 @@
     id=71 	name=Sprint
     id=72 	name=Super force
     id=73 	name=Possède [Équipement]
+    id=74	name=Précision chirurgicale
+    id=75	name=Maître d'armes
+    id=76	name=Tacticien
+    id=77	name=Provocation
+    id=78	name=Coriace
+    id=79	name=Tir instincitf
+    id=80	name=Lien Zombie
+    
