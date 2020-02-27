@@ -1,4 +1,4 @@
-# Skills List FR  
+### Skill List
     id=1 	name=+1 Action
     id=2 	name=+1 Dégât: [Type]
     id=3 	name=+1 Dégât avec [Équipement]
